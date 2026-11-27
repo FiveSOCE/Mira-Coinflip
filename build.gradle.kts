@@ -11,4 +11,5 @@ dependencies {
     compileOnly("com.github.MilkBowl:VaultAPI:1.7")
 }
 java { toolchain.languageVersion.set(JavaLanguageVersion.of(17)) }
-tasks.jar { archiveBaseName.set("Mira-Coinflip-1.18") }
+tasks.withType<JavaCompile>().configureEach { options.release.set(17) }
+tasks.jar { archiveFileName.set("MiraCoinflip_1.18.2.jar") }
