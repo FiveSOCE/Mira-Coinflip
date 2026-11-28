@@ -4,14 +4,6 @@ Player-to-player 50/50 coinflip games for the Mira Paper server suite.
 
 Mira-Coinflip is designed for item wagers, matched Vault-backed money wagers, escrowed stakes, player-controlled self-exclusion, match history and secure reward collection.
 
-## Current Release
-
-**v0.1.0-dev** — development foundations for Paper/Minecraft **26.2** (Java 25) and **1.18.2** (Java 17).
-
-**Not production ready.** The current development code provides the `/cf` lobby placeholder and persistent self-exclusion. Wager creation, escrow, rolling, payouts, history and collections are **not implemented or enabled**. No tested release JAR has been published.
-
-[View releases](https://github.com/FiveSOCE/Mira-Coinflip/releases)
-
 ## Downloads and compatibility
 
 | Server target | Java | Final JAR name | Download |
@@ -24,6 +16,15 @@ Mira-Coinflip is designed for item wagers, matched Vault-backed money wagers, es
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
 [Legacy source](https://github.com/FiveSOCE/Mira-Coinflip/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Coinflip) · [All releases](https://github.com/FiveSOCE/Mira-Coinflip/releases)
+
+
+## Development status
+
+**v0.1.0-dev** — development foundations for Paper/Minecraft **26.2** (Java 25) and **1.18.2** (Java 17).
+
+**Not production ready.** The current development code provides the `/cf` lobby placeholder and persistent self-exclusion. Wager creation, escrow, rolling, payouts, history and collections are **not implemented or enabled**. Development JARs are available, but no production-ready gameplay release has been verified.
+
+[View releases](https://github.com/FiveSOCE/Mira-Coinflip/releases)
 
 ## Requirements
 
