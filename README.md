@@ -12,18 +12,16 @@ Mira-Coinflip is designed for item wagers, matched Vault-backed money wagers, es
 
 [View releases](https://github.com/FiveSOCE/Mira-Coinflip/releases)
 
-## JAR Downloads
+## Downloads and compatibility
 
-Both development JARs have been **compiled successfully by GitHub Actions** and published as directly downloadable GitHub release assets.
+| Server target | Java | Final JAR name | Download |
+| --- | --- | --- | --- |
+| **Paper 1.18.2** | 17 | Not published | [Check legacy build artifacts](https://github.com/FiveSOCE/Mira-Coinflip/actions) — no direct release JAR verified |
+| **Paper 1.21.11–26.2 / modern target** | Java 21 baseline; Paper 26.2 may require Java 25 | `Mira-Coinflip-26.2-0.1.0-dev.jar` | [Download modern JAR](https://github.com/FiveSOCE/Mira-Coinflip/releases/download/dev-26.2/Mira-Coinflip-26.2-0.1.0-dev.jar) |
 
-| Minecraft version | Direct JAR download | Java |
-| --- | --- | --- |
-| Paper 26.2 | **[Download Mira-Coinflip-26.2-0.1.0-dev.jar](https://github.com/FiveSOCE/Mira-Coinflip/releases/download/dev-26.2/Mira-Coinflip-26.2-0.1.0-dev.jar)** | Java 25 |
-| Paper 1.18.2 | **[Download Mira-Coinflip-1.18-0.1.0-dev.jar](https://github.com/FiveSOCE/Mira-Coinflip/releases/download/dev-1.18/Mira-Coinflip-1.18-0.1.0-dev.jar)** | Java 17 |
+Install only one versioned JAR. A successful compilation is not a guarantee of in-game feature compatibility.
 
-These links download the actual `.jar` files, not an Actions artifact ZIP, GitHub workflow page or source archive. Builds are published from the corresponding [26.2](https://github.com/FiveSOCE/Mira-Coinflip/tree/feature/coinflip-26.2) and [1.18](https://github.com/FiveSOCE/Mira-Coinflip/tree/compat/1.18) branches.
-
-**Development preview only:** Actual coinflip wagering, escrow, payouts, storage and history are not implemented yet. Do not use these builds as a functioning coinflip gambling plugin.
+[Legacy source](https://github.com/FiveSOCE/Mira-Coinflip/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Coinflip) · [All releases](https://github.com/FiveSOCE/Mira-Coinflip/releases)
 
 ## Requirements
 
@@ -113,18 +111,14 @@ Persistent match escrow, history and reward queues are planned but are not yet s
 
 Mira-Coinflip is **standalone** and does not require MiraCore.
 
-## Building
-
-Check out the target branch, install the corresponding JDK and Gradle, then run:
-
-```bash
-gradle clean build
-```
-
-The output JAR is created in `build/libs/`. GitHub Actions is configured to upload branch-specific JAR artifacts. The development builds have passed GitHub Actions compilation and basic JAR-content validation. Runtime testing is not yet complete.
-
 ## License
 
 Copyright © 2026 FiveSOCE. **All Rights Reserved.**
 
 [View LICENSE](https://github.com/FiveSOCE/Mira-Coinflip/blob/feature/coinflip-26.2/LICENSE).
+
+## Dependencies and installation
+
+- **Required:** No mandatory plugin dependencies declared; matching Paper version and Java runtime.
+- **Optional integrations:** Vault.
+- Back up plugin data, remove old JARs, and restart after installing the appropriate release.
