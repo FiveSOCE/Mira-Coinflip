@@ -16,7 +16,7 @@ Mira-Coinflip is designed for item wagers, matched Vault-backed money wagers, es
 
 | Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
-| **Paper 1.18.2** | 17 | Not published | [Check legacy build artifacts](https://github.com/FiveSOCE/Mira-Coinflip/actions) — no direct release JAR verified |
+| **Paper 1.18.2** | 17 | `MiraCoinflip_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Coinflip/releases/download/dev-1.18.2/MiraCoinflip_1.18.2.jar) |
 | **Paper 1.21.11–26.2 / modern target** | Java 21 baseline; Paper 26.2 may require Java 25 | `Mira-Coinflip-26.2-0.1.0-dev.jar` | [Download modern JAR](https://github.com/FiveSOCE/Mira-Coinflip/releases/download/dev-26.2/Mira-Coinflip-26.2-0.1.0-dev.jar) |
 
 Install only one versioned JAR. A successful compilation is not a guarantee of in-game feature compatibility.
